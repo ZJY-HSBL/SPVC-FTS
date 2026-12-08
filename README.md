@@ -1,12 +1,12 @@
 # SPVC-FTS
 
-Python implementation in progress of the two-stage semiparametric varying-coefficient fuzzy time-series model described by Chen L. and Lu Q. J., *Mathematical Modeling and Its Applications*, 15(1), 10–20 (2026), DOI: 10.19943/j.2095-3070.jmmia.2026.01.02.
+Independent Python implementation of the two-stage semiparametric varying-coefficient fuzzy time-series model in Chen L. and Lu Q. J., *Mathematical Modeling and Its Applications*, 15(1), 10–20 (2026), DOI: 10.19943/j.2095-3070.jmmia.2026.01.02.
 
 **Status / 复现状态：** 两阶段拟合、四种核函数、留一带宽选择、模糊化、MSE、MAE 和三角模糊数 MSM 已实现，并已使用深证成指、黄金和上海气温数据运行。**不同数据源及实现假设会造成结果差异；除自定义 AR 基线及 Cook 距离近似诊断外，原文其他对比方法和模糊异常值检测尚未复现。**
 
 ## 实验结果 / Experimental results
 
-### 论文同主题案例：本仓库实际运行
+### 三组样本内拟合实验
 
 三组数据分别为深证成指（199 条原始价格，2023-02-24 至 2023-12-15）、黄金日 K 线（304 条，时间戳为 2023-07-19 至 2024-09-19）、上海日均气温（123 条，2017-05-01 至 2017-08-31）。**气温年份与论文不同；黄金日 K 线交易时间与论文来源可能不同，条数也不同。** 金融数据使用论文的三角模糊收益率公式；气温以一阶差分为中心。完整结果是样本内拟合而非未来预测。
 
